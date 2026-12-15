@@ -1,0 +1,10 @@
+a:hover { text-decoration: none; }
+
+/* a visible outline for keyboard users */
+button:focus-visible { outline: 2px solid #1f6feb; }
+
+/* zebra table */
+tbody tr:nth-child(even) { background: #f6f8fa; }
+
+/* a border on every item except the last one */
+.list li:not(:last-child) { border-bottom: 1px solid #d0d7de; }

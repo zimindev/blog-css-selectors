@@ -1,0 +1,4 @@
+.menu a { }       /* any link inside .menu, at any depth */
+.menu > li { }    /* only direct children */
+h2 + p { }        /* the paragraph right after an h2 */
+h2 ~ p { }        /* all sibling paragraphs after an h2 */

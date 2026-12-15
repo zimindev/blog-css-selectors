@@ -1,0 +1,4 @@
+p { }          /* every <p> */
+.card { }      /* elements with class="card" */
+#header { }    /* the element with id="header" */
+* { }          /* everything */

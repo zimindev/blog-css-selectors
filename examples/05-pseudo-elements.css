@@ -1,0 +1,7 @@
+.external::after {
+  content: " ↗";
+}
+
+::selection {
+  background: #ffdf5d;
+}

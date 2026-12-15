@@ -1,0 +1,8 @@
+/* instead of three separate selectors */
+:is(h1, h2, h3) a { color: inherit; }
+
+/* the same, but with zero specificity: easy to override */
+:where(h1, h2, h3) { margin-block: 1em 0.5em; }
+
+/* a label that contains a checked checkbox */
+label:has(input:checked) { font-weight: 700; }

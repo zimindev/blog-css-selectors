@@ -1,0 +1,4 @@
+input[type="email"] { }        /* exact value */
+a[href^="https://"] { }        /* starts with */
+a[href$=".pdf"] { }            /* ends with */
+a[href*="github"] { }          /* contains */
