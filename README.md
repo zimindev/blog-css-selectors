@@ -6,6 +6,8 @@
 
 📖 Read on the blog: [blog.zimin.dev/css-selectors-guide-with-examples](https://blog.zimin.dev/css-selectors-guide-with-examples/)
 
+▶️ Live demo: [zimindev.github.io/blog-css-selectors](https://zimindev.github.io/blog-css-selectors/)
+
 Hi, friends! Selectors tell the browser which elements to style. The better you know them, the fewer extra classes you need in your HTML. Here are the ones I find most useful.
 
 ## Simple selectors

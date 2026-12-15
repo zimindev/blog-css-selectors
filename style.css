@@ -1,0 +1,10 @@
+.list { padding: 0; list-style: none; }
+.list li { padding: 12px 16px; }
+.list li:nth-child(even) { background: #161b22; }
+.list li:not(:last-child) { border-bottom: 1px solid #30363d; }
+
+a { color: #d2a8ff; }
+.external::after { content: " ↗"; }
+a[href$=".pdf"]::before { content: "📄 "; }
+
+label:has(input:checked) { font-weight: 700; }
